@@ -18,3 +18,6 @@ function showEstimate() {
 service.addEventListener('change', showEstimate);
 repairs.addEventListener('input', showEstimate);
 showEstimate();
+html {
+  scroll-behavior: smooth;
+}
